@@ -6,3 +6,15 @@ psycopg2-binary
 matplotlib
 seaborn
 jupyter
+streamlit
+joblib
+plotly
+openpyxl
+pandas
+numpy
+scikit-learn
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+jupyter
